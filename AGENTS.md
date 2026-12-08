@@ -24,6 +24,7 @@
 ├── .gitattributes            Git 文本文件的换行规范化配置
 ├── AGENTS.md                 项目维护约定与决策依据
 ├── README.md                 面向读者的规则索引和适用范围
+├── LICENSE                   CC BY-NC-SA 4.0 正式条款
 ├── ads_spara_portrule.md     ADS 网络声明、矩阵列标签与列序识别
 ├── ansys_spara_portrule.md   Ansys 编号端口映射与完整名称识别
 ├── cadence_spara_portrule.md Cadence 主表行序、工程 ID、差分绑定与抬头精简
